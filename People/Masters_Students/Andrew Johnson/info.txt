@@ -1,0 +1,8 @@
+Name: Andrew Johnson
+Role: Master's Student, Robotics (MnRI)
+Interests: perception and autonomous control research
+LinkedIn: https://www.linkedin.com/in/andrew-johnsonmn/
+Photo Focus: 30% top
+
+Bio:
+Andrew has a background in machine learning for perception in aviation. He holds a B.S. in Computer Science and Cognitive Science from the University of Minnesota Duluth.
