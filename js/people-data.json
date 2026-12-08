@@ -134,6 +134,22 @@
       "title": "Master's Students",
       "members": [
         {
+          "name": "Andrew Johnson",
+          "role": "Master's Student, Robotics (MnRI)",
+          "roles": [
+            "Master's Student, Robotics (MnRI)"
+          ],
+          "photo": "andrew-johnson.jpg",
+          "photoFocus": "30% top",
+          "blurb": "Interested in perception and autonomous control research. Andrew has a background in machine learning for perception in aviation. He holds a B.S. in Computer Science and Cognitive Science from the University of Minnesota Duluth.",
+          "links": [
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/andrew-johnsonmn/"
+            }
+          ]
+        },
+        {
           "name": "Nathan Harbinson",
           "role": "M.S. Mechanical Engineering, 2026",
           "roles": [
