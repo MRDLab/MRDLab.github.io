@@ -1,0 +1,6 @@
+Name: Maiia Gareeva
+Role: Undergraduate Researcher, Data Science and Statistics
+Website: https://maiiagareeva-beeinboots.vercel.app/
+
+Bio:
+Interested in medical AI and medical imaging. Works on 3D blood vessel models from CT angiography scans and on connecting the catheter navigation simulator with the robot and control systems.
